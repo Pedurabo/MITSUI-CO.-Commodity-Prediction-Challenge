@@ -35,3 +35,9 @@ Apply this standard to development, maintenance, and implementation prompts. It 
 
 Reference: Chip Huyen, *AI Engineering: Building Applications with Foundation Models* (O'Reilly, 2025), and the author's public companion materials at https://github.com/chiphuyen/aie-book. This standard is an original, portfolio-specific adaptation.
 <!-- PORTFOLIO-AI-ENGINEERING-V1-END -->
+
+<!-- PORTFOLIO-AI-ENGINEERING-V5-BEGIN -->
+## Portfolio engineering standard V5
+
+Before planning or implementing changes, read and apply [Evidence-Driven AI Engineering V5](docs/EVIDENCE-DRIVEN-AI-ENGINEERING-V5.md) alongside the existing instructions above. Apply its acceptance checklist to relevant changes, including algorithm selection, data quality, NLP evaluation and human impact where applicable. Record actual evidence and limitations. Preserve stricter project-specific requirements, authorization boundaries and existing accepted checkpoints. Do not introduce AI merely to satisfy the standard.
+<!-- PORTFOLIO-AI-ENGINEERING-V5-END -->
